@@ -1,2 +1,1 @@
-# gurukrupa-social-images
-Public image library for Gurukrupa Dairy Farm social media automation
+Product images for Gurukrupa Dairy Farm social media posts.
